@@ -13,7 +13,7 @@ def audio_process(audio_file):
 
 def diarization_audio(audio_file):
     pipeline = Pipeline.from_pretrained("pyannote/speaker-diarization",
-                                        use_auth_token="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")
+                                        use_auth_token="")
     diarization = pipeline({'audio': audio_file})
     return diarization
 
