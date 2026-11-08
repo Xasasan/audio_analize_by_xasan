@@ -1,0 +1,4 @@
+.idea/
+processed_audio.wav
+__pycache__/
+.venv/
